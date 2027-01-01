@@ -1,0 +1,34 @@
+PAGINA: PARA MIS CHICAS SUPERPODEROSAS — 2027
+================================================
+
+Esta versión usa una paleta más suave y neutral: crema, verde salvia y azul grisáceo. Está pensada primero para teléfonos y también se adapta a pantallas grandes.
+
+ABRIR
+1. Descomprime el ZIP.
+2. Abre index.html en un navegador.
+3. Para compartirla con tus amigas, publica la carpeta en Netlify o GitHub Pages y envíales el enlace. El ZIP por sí solo no es un enlace web.
+
+MUSICA
+- Pon tu canción en multimedia/cancion.mp3.
+- La canción comienza al tocar “Entrar a nuestro rinconcito”. Los navegadores móviles bloquean normalmente el autoplay con sonido hasta que la persona toca la pantalla.
+- Cambia el volumen en script/script.js: NORMAL_VOLUME.
+
+VIDEOS
+- Pon tus videos en multimedia/video-1.mp4 y multimedia/video-2.mp4.
+- Los videos tienen controles y se reproducen dentro de la página en móviles.
+- Al reproducirse un video, la canción baja automáticamente; al pausar o terminar, vuelve poco a poco al volumen normal.
+- Puedes duplicar un bloque <article class="video-card"> en index.html para añadir más.
+
+FOTOS
+- Sustituye img/foto-1.jpg hasta img/foto-8.jpg por tus fotografías.
+- Opcionalmente, añade img/portada-video-1.jpg e img/portada-video-2.jpg como miniaturas de los videos.
+- Mantén los mismos nombres o actualiza el src correspondiente en index.html.
+- Edita los comentarios debajo de cada foto en index.html.
+
+EDITAR
+- index.html: carta, títulos, pies de foto, videos y contenido.
+- style/style.css: colores, fuentes, tamaños y diseño adaptable.
+- script/script.js: música y control automático de volumen.
+
+CONSEJO
+Comprime las fotos y los videos antes de subirlos para que la página abra rápido usando datos móviles. Usa MP4 (H.264) para buena compatibilidad. Google Fonts necesita internet; si no hay conexión, se usarán fuentes alternativas.
